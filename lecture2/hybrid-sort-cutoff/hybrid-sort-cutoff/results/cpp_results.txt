@@ -1,0 +1,54 @@
+n=10000  (ms per sort; * = within 5% of best)
+  k=   1      0.692 ms 
+  k=   2      0.598 ms 
+  k=   4      0.581 ms 
+  k=   8      0.571 ms 
+  k=  12      0.550 ms 
+  k=  16      0.530 ms 
+  k=  24      0.531 ms 
+  k=  32      0.524 ms 
+  k=  48      0.501 ms 
+  k=  64      0.504 ms 
+  k=  96      0.465 ms *
+  k= 128      0.485 ms *
+  k= 192      0.500 ms 
+  k= 256      0.494 ms 
+  k= 512      0.586 ms 
+  -> best k=96, speedup vs pure merge sort = 1.49x
+
+n=100000  (ms per sort; * = within 5% of best)
+  k=   1      8.614 ms 
+  k=   2      7.508 ms 
+  k=   4      6.717 ms 
+  k=   8      6.503 ms 
+  k=  12      6.330 ms 
+  k=  16      6.260 ms 
+  k=  24      6.177 ms *
+  k=  32      6.099 ms *
+  k=  48      6.090 ms *
+  k=  64      5.999 ms *
+  k=  96      6.086 ms *
+  k= 128      5.965 ms *
+  k= 192      5.952 ms *
+  k= 256      6.228 ms *
+  k= 512      7.268 ms 
+  -> best k=192, speedup vs pure merge sort = 1.45x
+
+n=1000000  (ms per sort; * = within 5% of best)
+  k=   1     86.071 ms 
+  k=   2     84.401 ms 
+  k=   4     88.790 ms 
+  k=   8     81.242 ms 
+  k=  12     81.480 ms 
+  k=  16     77.426 ms *
+  k=  24     77.688 ms *
+  k=  32     77.892 ms *
+  k=  48     75.977 ms *
+  k=  64     75.292 ms *
+  k=  96     75.184 ms *
+  k= 128     76.623 ms *
+  k= 192     78.471 ms *
+  k= 256     81.161 ms 
+  k= 512    105.901 ms 
+  -> best k=96, speedup vs pure merge sort = 1.14x
+
