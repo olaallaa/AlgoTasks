@@ -1,0 +1,29 @@
+# A small made-up neighbourhood.
+# Format: PlaceA PlaceB length_in_metres speed_limit_kmh [oneway]
+# "oneway" means traffic can only go from PlaceA to PlaceB.
+
+# Busy centre streets (30 km/h)
+Pizza_House  Nile_Sq       400 30
+Nile_Sq      Market        500 30
+Market       School        600 30
+School       Home_C        300 30
+Nile_Sq      Mosque        350 30
+Mosque       Park          450 30
+Market       Park          400 30
+Park         Home_A        250 30
+Market       Home_B        300 30
+Home_B       Home_D        200 30 oneway
+Park         Home_D        500 30
+Home_C       Home_D        450 30
+Kebab_Corner Market        500 30
+
+# Longer but faster roads around the edge
+Pizza_House  Bridge_N      700 50
+Bridge_N     Ring_East    1500 70
+Ring_East    Home_C        800 50
+Kebab_Corner Clinic        600 40
+Clinic       Bridge_S      900 50
+Bridge_S     Ring_East    1200 70
+
+# You can drive OUT of Dead_End but not into it
+Dead_End     Market        250 30 oneway

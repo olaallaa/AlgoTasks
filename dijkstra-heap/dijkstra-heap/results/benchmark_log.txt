@@ -1,0 +1,16 @@
+sparse V=  100 E=    297  heap=     0.12 ms  array=     0.38 ms  array/heap=  3.06x
+sparse V=  250 E=    748  heap=     0.19 ms  array=     1.41 ms  array/heap=  7.53x
+sparse V=  500 E=   1500  heap=     0.45 ms  array=     6.65 ms  array/heap= 14.73x
+sparse V= 1000 E=   2999  heap=     0.98 ms  array=    28.44 ms  array/heap= 29.14x
+sparse V= 2000 E=   6000  heap=     2.20 ms  array=   126.80 ms  array/heap= 57.57x
+sparse V= 4000 E=  11996  heap=     4.81 ms  array=   500.93 ms  array/heap=104.24x
+sparse V= 8000 E=  24000  heap=    12.06 ms  array=  2072.09 ms  array/heap=171.82x
+dense  V=  100 E=   2472  heap=     0.25 ms  array=     0.33 ms  array/heap=  1.33x
+dense  V=  200 E=   9940  heap=     0.79 ms  array=     1.26 ms  array/heap=  1.58x
+dense  V=  400 E=  39898  heap=     3.87 ms  array=     6.44 ms  array/heap=  1.67x
+dense  V=  800 E= 159803  heap=    20.25 ms  array=    34.61 ms  array/heap=  1.71x
+dense  V= 1200 E= 359710  heap=    48.53 ms  array=    80.47 ms  array/heap=  1.66x
+
+Growth exponent of time vs V (log-log slope, smallest -> largest V):
+  sparse: heap 1.04   array 1.96
+  dense: heap 2.13   array 2.22

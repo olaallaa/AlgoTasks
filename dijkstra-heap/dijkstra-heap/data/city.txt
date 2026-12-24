@@ -1,0 +1,17 @@
+# A small made-up downtown. Weights are walking minutes.
+Station       Market_Square  4
+Station       Library        7
+Market_Square Library        2
+Market_Square Cathedral      6
+Library       Museum         5
+Library       Park           9
+Cathedral     Museum         3
+Cathedral     Old_Bridge     8
+Museum        Park           2
+Museum        University     6
+Park          University     3
+Old_Bridge    University     4
+University    Stadium        5
+Park          Stadium        7
+Old_Bridge    Harbor         6
+Stadium       Harbor         9

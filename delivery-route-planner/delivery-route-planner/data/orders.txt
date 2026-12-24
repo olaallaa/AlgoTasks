@@ -1,0 +1,6 @@
+# order_id restaurant customer prep_minutes
+1 Pizza_House  Home_C    12
+2 Pizza_House  Home_A    12
+3 Kebab_Corner Home_D     8
+4 Kebab_Corner Dead_End   8
+5 Pizza_House  Home_B    15
